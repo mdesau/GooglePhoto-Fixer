@@ -1,0 +1,16 @@
+# Personal media and generated conversions must never be published.
+*.[mM][oO][vV]
+*.[mM][pP]4
+*.[mM]4[vV]
+*.[mM][kK][vV]
+*.[aA][vV][iI]
+*.[wW][eE][bB][mM]
+*.lock
+.gpf-*
+.DS_Store
+.env
+.env.*
+__pycache__/
+.venv/
+dev/tmp/
+data/real/
